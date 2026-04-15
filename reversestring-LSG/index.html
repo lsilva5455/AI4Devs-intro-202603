@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reverse String</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-900 to-slate-800 flex items-center justify-center p-4">
+  <div class="w-full max-w-md bg-slate-700/50 backdrop-blur rounded-2xl shadow-2xl p-8 flex flex-col gap-6">
+
+    <h1 class="text-3xl font-bold text-center text-white tracking-tight">
+      Reverse String
+    </h1>
+
+    <input
+      id="inputText"
+      type="text"
+      placeholder="Type something..."
+      autocomplete="off"
+      class="w-full rounded-xl px-4 py-3 text-white bg-slate-800 border border-slate-600 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition"
+    />
+
+    <div id="actions" class="hidden flex-col gap-4">
+      <button
+        id="reverseBtn"
+        class="w-full rounded-xl px-4 py-3 font-semibold text-white bg-indigo-600 hover:bg-indigo-500 active:scale-95 transition"
+      >
+        Reverse 🔄
+      </button>
+
+      <div class="rounded-xl px-4 py-3 bg-slate-800 border border-slate-600 min-h-[3rem] flex items-center">
+        <span id="result" class="text-white break-all"></span>
+      </div>
+
+      <button
+        id="copyBtn"
+        class="w-full rounded-xl px-4 py-3 font-semibold text-white bg-emerald-600 hover:bg-emerald-500 active:scale-95 transition"
+      >
+        Copy 📋
+      </button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
